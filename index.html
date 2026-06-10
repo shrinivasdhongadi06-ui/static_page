@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova | Technology & Innovation</title>
+    <meta name="description" content="A modern technology and innovation agency.">
+    <!-- Font Awesome for icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Tech<span>Nova</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#statistics">Stats</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-bg">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+        </div>
+        <div class="hero-content reveal">
+            <h1>Innovate the <span class="neon-text">Future</span></h1>
+            <p>Empowering your business with cutting-edge technological solutions, visionary design, and secure infrastructure.</p>
+            <a href="#services" class="cta-btn">Discover More</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">About Us</h2>
+            <div class="about-grid">
+                <div class="about-card glass reveal">
+                    <i class="fas fa-rocket"></i>
+                    <h3>Fast Performance</h3>
+                    <p>Optimized for speed and efficiency, ensuring seamless user experiences and higher conversions.</p>
+                </div>
+                <div class="about-card glass reveal">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Secure by Design</h3>
+                    <p>Implementing top-tier security protocols to protect your valuable data and user privacy.</p>
+                </div>
+                <div class="about-card glass reveal">
+                    <i class="fas fa-brain"></i>
+                    <h3>AI Integration</h3>
+                    <p>Leveraging artificial intelligence to automate, scale, and innovate your workflows.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title reveal">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card glass reveal">
+                    <i class="fas fa-code"></i>
+                    <h3>Web Development</h3>
+                    <p>Custom, responsive websites built with modern frameworks and best practices.</p>
+                </div>
+                <div class="service-card glass reveal">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>App Design</h3>
+                    <p>Intuitive and engaging mobile applications for iOS and Android platforms.</p>
+                </div>
+                <div class="service-card glass reveal">
+                    <i class="fas fa-cloud"></i>
+                    <h3>Cloud Solutions</h3>
+                    <p>Scalable cloud infrastructure to support your growing business needs.</p>
+                </div>
+                <div class="service-card glass reveal">
+                    <i class="fas fa-database"></i>
+                    <h3>Data Analytics</h3>
+                    <p>Transform raw data into actionable insights for strategic decision making.</p>
+                </div>
+                <div class="service-card glass reveal">
+                    <i class="fas fa-lock"></i>
+                    <h3>Cybersecurity</h3>
+                    <p>Comprehensive audits and protection plans against modern digital threats.</p>
+                </div>
+                <div class="service-card glass reveal">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>SEO Optimization</h3>
+                    <p>Improve your online visibility and drive organic traffic to your platform.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Our Portfolio</h2>
+            <div class="portfolio-filters reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="app">App</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item glass reveal" data-category="web">
+                    <div class="portfolio-img" style="background: linear-gradient(45deg, #1f2833, #0b0c10);">
+                        <span>E-commerce Platform</span>
+                    </div>
+                </div>
+                <div class="portfolio-item glass reveal" data-category="app">
+                    <div class="portfolio-img" style="background: linear-gradient(45deg, #1f2833, #00f3ff);">
+                        <span>Fitness Tracker App</span>
+                    </div>
+                </div>
+                <div class="portfolio-item glass reveal" data-category="design">
+                    <div class="portfolio-img" style="background: linear-gradient(45deg, #45a29e, #1f2833);">
+                        <span>Brand Identity</span>
+                    </div>
+                </div>
+                <div class="portfolio-item glass reveal" data-category="web">
+                    <div class="portfolio-img" style="background: linear-gradient(45deg, #0b0c10, #45a29e);">
+                        <span>Corporate Portal</span>
+                    </div>
+                </div>
+                <div class="portfolio-item glass reveal" data-category="app">
+                    <div class="portfolio-img" style="background: linear-gradient(45deg, #00f3ff, #1f2833);">
+                        <span>FinTech Dashboard</span>
+                    </div>
+                </div>
+                <div class="portfolio-item glass reveal" data-category="design">
+                    <div class="portfolio-img" style="background: linear-gradient(45deg, #1f2833, #0b0c10);">
+                        <span>Marketing Assets</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="statistics" class="section bg-alt">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card glass reveal">
+                    <div class="stat-number" data-target="250">0</div>
+                    <div class="stat-text">Projects Completed</div>
+                </div>
+                <div class="stat-card glass reveal">
+                    <div class="stat-number" data-target="150">0</div>
+                    <div class="stat-text">Happy Clients</div>
+                </div>
+                <div class="stat-card glass reveal">
+                    <div class="stat-number" data-target="45">0</div>
+                    <div class="stat-text">Awards Won</div>
+                </div>
+                <div class="stat-card glass reveal">
+                    <div class="stat-number" data-target="1000">0</div>
+                    <div class="stat-text">Cups of Coffee</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Client Testimonials</h2>
+            <div class="testimonial-slider glass reveal">
+                <div class="slide active">
+                    <p class="quote">"TechNova transformed our digital presence. Their team is highly professional and delivered beyond our expectations."</p>
+                    <div class="author">- Jane Doe, CEO of FutureCorp</div>
+                </div>
+                <div class="slide">
+                    <p class="quote">"The app they built for us is fast, intuitive, and visually stunning. Highly recommend their services!"</p>
+                    <div class="author">- John Smith, Founder of StartupX</div>
+                </div>
+                <div class="slide">
+                    <p class="quote">"Exceptional attention to detail and outstanding customer support. A truly innovative agency."</p>
+                    <div class="author">- Sarah Lee, Marketing Director</div>
+                </div>
+                <div class="slider-controls">
+                    <button id="prev-slide"><i class="fas fa-chevron-left"></i></button>
+                    <button id="next-slide"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title reveal">Get In Touch</h2>
+            <div class="contact-container glass reveal">
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name">
+                        <span class="error" id="name-error">Name is required</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Your Email">
+                        <span class="error" id="email-error">Please enter a valid email</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message"></textarea>
+                        <span class="error" id="message-error">Message cannot be empty</span>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+                    <div id="form-success" class="success-msg">Message sent successfully!</div>
+                </form>
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Innovation Drive, Tech City</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> hello@technova.com</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <a href="#" class="logo">Tech<span>Nova</span></a>
+                <p>&copy; 2026 TechNova. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
